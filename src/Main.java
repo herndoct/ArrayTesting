@@ -12,7 +12,7 @@ public class FriendList {
 
         while (!done) {
             Object SafeInput = null;
-            nameInput = SafeInput.getClass(in,"Tyler");
+            nameInput = String.valueOf(SafeInput.getClass());
 
             if (nameInput.equalsIgnoreCase("Quit")) {
                 done = true;
